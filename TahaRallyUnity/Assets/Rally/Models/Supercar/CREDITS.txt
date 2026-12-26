@@ -1,0 +1,5 @@
+"Car Concept" by Eric Chadwick / Darmstadt Graphics Group GmbH (2024), licence CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+Source: https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/CarConcept
+Made from the public-domain (CC0) "Free Concept Car 004" by Unity Fan.
+Changed for the game: all Khronos and 3D Commerce logos removed, front wheels straightened, parts joined, scaled to 94 %, rally spotlights, rear wing, tail light bar and exhausts added, simpler copy made for the rival cars.
+Commercial use is allowed, but this credit must stay in the game (it is on the Credits screen).

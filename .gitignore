@@ -1,0 +1,22 @@
+# Unity makes these again
+Library/
+Temp/
+Logs/
+Obj/
+UserSettings/
+Builds/
+*.csproj
+*.sln
+*.slnx
+
+# Made by the menu Rally > Build stages
+TahaRallyUnity/Assets/Rally/Generated/
+TahaRallyUnity/Assets/Rally/Generated.meta
+TahaRallyUnity/Assets/Rally/Koivula.unity
+TahaRallyUnity/Assets/Rally/Koivula.unity.meta
+TahaRallyUnity/Assets/Rally/Frostviken.unity
+TahaRallyUnity/Assets/Rally/Frostviken.unity.meta
+
+# Windows
+Thumbs.db
+Desktop.ini

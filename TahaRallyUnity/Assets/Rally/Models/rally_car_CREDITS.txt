@@ -1,0 +1,3 @@
+Rally Car, v1 (2026-10-27), from https://tevy.dev/models/rally-car
+Licence: CC0 1.0 (public domain), also stated inside the original GLB file. Free for commercial use, no credit needed.
+Converted to FBX for Unity: parts regrouped, brake calipers left out.
